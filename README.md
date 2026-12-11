@@ -47,17 +47,40 @@ Procedure for Load test:
 6.   After tabulating all the readings the load is brought to its initial position.
 7.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
-Tabulation for Open Circuit Test
+Tabulation for Open Circuit Test:
+<img width="720" height="1016" alt="WhatsApp Image 2026-10-21 at 12 40 57 PM" src="https://github.com/user-attachments/assets/ca1a1a52-f2d2-48b2-880e-34f84ef66e08" />
+
 
 Tabulation for Load Test:
 
+
+<img width="720" height="964" alt="WhatsApp Image 2026-10-21 at 12 40 47 PM" src="https://github.com/user-attachments/assets/bea5962a-ac6a-4c95-b11a-92e9dbace0e5" />
+
 Model graph:
-Calculation: 
+    
+     Magnetisation characteristics of DC Shunt Generator :
+<img width="1600" height="569" alt="WhatsApp Image 2026-10-21 at 12 44 53 PM" src="https://github.com/user-attachments/assets/c255bdad-4613-452e-8010-99193e9f8fc9" />
+
+     Load characteristics of DC Shunt Generator:
+<img width="920" height="344" alt="WhatsApp Image 2026-10-21 at 12 52 58 PM" src="https://github.com/user-attachments/assets/b4c018d6-4c35-451e-ab50-78596c72e69b" />
+
+
+Calculation:
+
+<img width="716" height="896" alt="WhatsApp Image 2026-10-21 at 1 21 16 PM" src="https://github.com/user-attachments/assets/c93b8c03-7d75-4244-8d63-95a6791fab16" />
+
+<img width="716" height="852" alt="WhatsApp Image 2026-10-21 at 1 21 27 PM" src="https://github.com/user-attachments/assets/91ecfee6-be0e-487e-8521-d88067013290" />
 
 Open circuit characteristics
 
+<img width="1428" height="746" alt="Screenshot 2026-10-10 230307" src="https://github.com/user-attachments/assets/fceec83b-4a5a-4cfb-bbf7-8f5899033172" />
+<img width="1362" height="425" alt="Screenshot 2026-10-10 230346" src="https://github.com/user-attachments/assets/a5c97b72-3447-4ed7-a5c3-bcd8d0df9833" />
+
   
 Load Characteristics:
- 
+<img width="1909" height="809" alt="Screenshot 2026-10-10 225135" src="https://github.com/user-attachments/assets/66e2e8bc-6e56-4058-a9ec-5fec847ad48d" />
+<img width="1716" height="611" alt="Screenshot 2026-10-10 225221" src="https://github.com/user-attachments/assets/5f2ffecd-46c2-4368-a5fe-ce4a0a457f25" />
+
+
 Result:
 The load test on separately excited generators and to obtain the characteristics was verified.
